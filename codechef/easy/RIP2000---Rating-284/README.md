@@ -4,14 +4,45 @@
 
 ## Problem
 
-_Description not available._
+### 2000
+
+Chef had collected $N$ notes of Rs. $2000$ to pay his total college fees. However, the government banned Rs. $2000$ notes.
+
+Chef wants to pay the same amount using Rs. $500$ notes only. Find the number of notes Chef needs.
+
+### Input Format
+
+Each test case consists of a single integer $N$ - the number of notes of Rs. $2000$ that Chef has collected.
+
+### Output Format
+
+Output a single integer - the number of Rs. $500$ notes needed.
+
+### Constraints
+- $1 \leq N \leq 100$
+### Sample 1:
+Input
+Output
+
+```
+4
+```
+
+```
+16
+
+```
+
+### Explanation:
+
+$4$ notes of Rs. $2000$ make a total of $4 \cdot 2000 = 8000$ rupees. This is equivalent to $16$ notes of Rs. $500$.
 
 ## Solution
 
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T17:25:33.405Z  
+**Submitted:** 2026-12-14T17:25:39.021Z  
 
 ```java
 import java.util.*;
@@ -23,25 +54,11 @@ class Codechef
 	public static void main (String[] args) throws java.lang.Exception
 	{
 		// your code goes here
-		Scanner sc = new Scanner(System.in);
-		int T = sc.nextInt();
-		
-		int i = 1;
-		while (i <= T)
-		{
-		    int X = sc.nextInt();
-		    int Y = sc.nextInt();
-		    
-		    if (X > Y)
-		    {
-		        System.out.println(X);
-		    }
-		    else{
-		        System.out.println(Y);
-		    }
-		    i++;
-		}
-
+        Scanner sc = new Scanner(System.in);
+        
+        int N = sc.nextInt();
+        System.out.println((N * 2000) / 500);
+           
 	}
 }
 
