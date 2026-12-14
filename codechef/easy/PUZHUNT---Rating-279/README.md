@@ -4,14 +4,85 @@
 
 ## Problem
 
-_Description not available._
+### Puzzle Hunt
+
+Chef and some of his friends are planning to participate in a puzzle hunt event.
+
+The rules of the puzzle hunt state:
+"This hunt is intended for teams of $6$ to $8$ people."
+
+Chef's team has $N$ people in total. Are they eligible to participate?
+
+### Input Format
+
+The first and only line of input will contain a single integer $N$: the number of people present in Chef's team.
+
+### Output Format
+
+Print the answer: `Yes` if Chef's team is eligible to participate, and `No` otherwise.
+
+Each letter in the output may be printed in either uppercase or lowercase, i.e, the outputs `NO`, `No`, `nO`, `no` will all be treated as equivalent.
+
+### Constraints
+- $1 \leq N \leq 10$
+### Sample 1:
+Input
+Output
+
+```
+4
+```
+
+```
+No
+```
+
+### Explanation:
+
+The puzzle hunt requires between $6$ and $8$ people in a team.
+$4$ isn't between $6$ and $8$, so Chef's team cannot participate.
+
+### Sample 2:
+Input
+Output
+
+```
+7
+```
+
+```
+Yes
+```
+
+### Explanation:
+
+Chef's team has $7$ people, and $7$ lies between $6$ and $8$.
+So, Chef's team can participate in the event.
+
+### Sample 3:
+Input
+Output
+
+```
+8
+
+```
+
+```
+Yes
+```
+
+### Explanation:
+
+Chef's team has $8$ people, and $8$ lies between $6$ and $8$.
+So, Chef's team can participate in the event.
 
 ## Solution
 
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T17:20:15.303Z  
+**Submitted:** 2026-12-14T17:20:20.954Z  
 
 ```java
 import java.util.*;
@@ -20,27 +91,22 @@ import java.io.*;
 
 class Codechef
 {
-	public static void main (String[] args) throws java.lang.Exception
-	{
-		// your code goes here
-		Scanner sc = new Scanner(System.in);
-		int T = sc.nextInt();
-		
-		int i = 1;
-		while (i <= T)
-		{
-		    int X = sc.nextInt();
-		    if (X >= 30){
-		        System.out.println("Yes");
-		    }
-		    else{
-		        System.out.println("No");
-		    }
-		    i++;
-		}
-	}
-}
+    public static void main(String[] args) throws java.lang.Exception
+    {
+        // your code goes here
+        Scanner sc = new Scanner(System.in);
+        
+        int N = sc.nextInt();
+        if (N >= 6 && N <= 8)
+        {
+            System.out.println("Yes");
+        }
+        else {
+            System.out.println("No");
+        }
 
+    }
+}
 ```
 
 ---
