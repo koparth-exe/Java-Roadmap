@@ -4,23 +4,19 @@ import java.io.*;
 
 class Codechef
 {
-	public static void main (String[] args) throws java.lang.Exception
-	{
-		// your code goes here
-		Scanner sc = new Scanner(System.in);
-		int T = sc.nextInt();
-		
-		int i = 1;
-		while (i <= T)
-		{
-		    int X = sc.nextInt();
-		    if (X >= 30){
-		        System.out.println("Yes");
-		    }
-		    else{
-		        System.out.println("No");
-		    }
-		    i++;
-		}
-	}
+    public static void main(String[] args) throws java.lang.Exception
+    {
+        // your code goes here
+        Scanner sc = new Scanner(System.in);
+        
+        int N = sc.nextInt();
+        if (N >= 6 && N <= 8)
+        {
+            System.out.println("Yes");
+        }
+        else {
+            System.out.println("No");
+        }
+
+    }
 }
