@@ -8,15 +8,16 @@ class Codechef
 	{
 		// your code goes here
 		Scanner sc = new Scanner(System.in);
-		int T = sc.nextInt();
-		
-		for (int i = 1; i <= T; i++)
-		{
-		    int K = sc.nextInt();
-		    int X = sc.nextInt();
-		    
-		    System.out.println(K * 7 - X);
+		int X = sc.nextInt();
+		if (X < 3){
+		    System.out.println("Gold");
 		}
-
+		else if(X >= 3 && X < 6)
+		{
+		    System.out.println("Silver");
+		}
+		else{
+		    System.out.println("Bronze");
+		}
 	}
 }
