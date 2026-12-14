@@ -60,7 +60,7 @@ YES
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T17:28:33.755Z  
+**Submitted:** 2026-12-14T17:28:38.694Z  
 
 ```java
 import java.util.*;
