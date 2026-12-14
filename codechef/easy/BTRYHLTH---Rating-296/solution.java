@@ -11,16 +11,11 @@ class Codechef
 		int T = sc.nextInt();
 		
 		int i = 1;
-		while(i <= T)
+		while (i <= T)
 		{
-		    int X = sc.nextInt();
-		    if (X >= 80)
-		    {
-		        System.out.println("Yes");
-		    }
-		    else{
-		        System.out.println("No");
-		    }
+		    int N = sc.nextInt();
+		    int M = sc.nextInt();
+		    System.out.println(N * M);
 		    i++;
 		}
 
