@@ -77,7 +77,7 @@ Example - Insufficient Funds
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T14:37:53.687Z  
+**Submitted:** 2026-12-14T14:41:35.401Z  
 
 ```java
 import java.util.*;
@@ -92,7 +92,6 @@ class Codechef
         Scanner sc = new Scanner(System.in);
         int X = sc.nextInt();
         double Y = sc.nextFloat();
-
         if (X + 0.50 <= Y && X % 5 == 0)
         {
             Y = (Y - X - 0.50);
