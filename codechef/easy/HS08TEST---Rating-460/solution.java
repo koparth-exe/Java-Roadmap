@@ -10,7 +10,6 @@ class Codechef
         Scanner sc = new Scanner(System.in);
         int X = sc.nextInt();
         double Y = sc.nextFloat();
-
         if (X + 0.50 <= Y && X % 5 == 0)
         {
             Y = (Y - X - 0.50);
