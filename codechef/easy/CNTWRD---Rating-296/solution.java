@@ -13,10 +13,9 @@ class Codechef
 		int i = 1;
 		while (i <= T)
 		{
-		    int X = sc.nextInt();
-		    int Y = sc.nextInt();
-		    
-		    System.out.println(10 * X + 90 * Y);
+		    int N = sc.nextInt();
+		    int M = sc.nextInt();
+		    System.out.println(N * M);
 		    i++;
 		}
 
