@@ -7,24 +7,10 @@ class Codechef
 	public static void main (String[] args) throws java.lang.Exception
 	{
 		// your code goes here
-		Scanner sc = new Scanner(System.in);
-		int T = sc.nextInt();
-		
-		int i = 1;
-		while (i <= T)
-		{
-		    int X = sc.nextInt();
-		    int Y = sc.nextInt();
-		    
-		    if (X > Y)
-		    {
-		        System.out.println(X);
-		    }
-		    else{
-		        System.out.println(Y);
-		    }
-		    i++;
-		}
-
+        Scanner sc = new Scanner(System.in);
+        
+        int N = sc.nextInt();
+        System.out.println((N * 2000) / 500);
+           
 	}
 }
