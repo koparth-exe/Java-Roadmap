@@ -12,7 +12,7 @@ class Codechef
 		int O = sc.nextInt();
 		int C = sc.nextInt();
 		    
-		if (R < (C + ((20 - O) * 6)))
+		if (R < (C + ((20 - O) * 6 * 6)))
 		{
 		    System.out.println("Yes");
 		}
