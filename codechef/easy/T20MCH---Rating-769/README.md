@@ -59,7 +59,7 @@ Similar to the previous explanation, the maximum total score that Team B can ach
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T08:20:22.597Z  
+**Submitted:** 2026-12-15T08:20:38.080Z  
 
 ```java
 import java.util.*;
@@ -76,7 +76,7 @@ class Codechef
 		int O = sc.nextInt();
 		int C = sc.nextInt();
 		    
-		if (R < (C + ((20 - O) * 6)))
+		if (R < (C + ((20 - O) * 6 * 6)))
 		{
 		    System.out.println("Yes");
 		}
