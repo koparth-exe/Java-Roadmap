@@ -77,7 +77,7 @@ It can be shown that this is optimal.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T08:41:36.488Z  
+**Submitted:** 2026-12-15T08:41:54.483Z  
 
 ```java
 import java.util.*;
