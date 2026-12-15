@@ -4,60 +4,68 @@
 
 ## Problem
 
-### Sale Season
+### Water Filling
 
-It's the sale season again and Chef bought items worth a total of $X$ rupees. The sale season offer is as follows:
+Chef has three water bottles. At any point, if at least two of them are empty, she will fill them up. But if at most one bottle is empty, she will wait, and not fill them up now.
 
-- if $X \le 100$, no discount.
-- if $100 \lt X \le 1000$, discount is $25$ rupees.
-- if $1000 \lt X \le 5000$, discount is $100$ rupees.
-- if $X \gt 5000$, discount is $500$ rupees.
+You are given three integers - $B_1, B_2,$ and $B_3$.
+If $B_1 = 1$, it means that the first bottle is full.
+If $B_1 = 0$, it means that the first bottle is empty.
+Similarly, $B_2$ denotes whether the second bottle is full or empty, and $B_3$ denotes it for the third bottle.
 
-Find the final amount Chef needs to pay for his shopping.
+Output "Water filling time", if Chef has to fill the bottles now. If not, output "Not now".
 
 ### Input Format
 - The first line of input will contain a single integer $T$, denoting the number of test cases.
-- Each test case consists of single line of input containing an integer $X$.
+- The only line of each test case contains three space-separated integers, $B_1, B_2, B_3$.
 ### Output Format
 
-For each test case, output on a new line the final amount Chef needs to pay for his shopping.
+For each test case, output on a new line, either "Water filling time", or "Not now".
 
 ### Constraints
-- $1 \leq T \leq 100$
-- $1 \leq X \leq 10000$
+- $1 \leq T \leq 1000$
+- $B_i$ is either $0$ or $1$
 ### Sample 1:
 Input
 Output
 
 ```
-4
-15
-70
-250
-1000
+5
+0 0 0
+1 1 1
+1 1 0
+0 1 0
+0 1 1
 
 ```
 
 ```
-15
-70
-225
-975
+Water filling time
+Not now
+Not now
+Water filling time
+Not now
 
 ```
 
 ### Explanation:
 
- **Test case $1$:**  Since $X \le 100$, there is no discount.
+ **Testcase 1:**  The inputs are $0, 0, 0$. So all three bottles are empty. Since at least two bottles are empty, it is "Water filling time".
 
- **Test case $3$:**  Here, $X = 250$. Since $100 \lt 250 \le 1000$, discount is of $25$ rupees. Therefore, Chef needs to pay $250-25 = 225$ rupees.
+ **Testcase 2:**  The inputs are $1, 1, 1$. So all three bottles are full. Since it is not the case that at least two bottles are empty, it is "Not now".
+
+ **Testcase 3:**  The inputs are $1, 1, 0$. So only one bottle is empty. Since it is not the case that at least two bottles are empty, it is "Not now".
+
+ **Testcase 4:**  The inputs are $0, 1, 0$. So two bottles are empty. Since at least two bottles are empty, it is "Water filling time".
+
+ **Testcase 5:**  The inputs are $0, 1, 1$. So only one bottle is empty. Since it is not the case that at least two bottles are empty, it is "Not now".
 
 ## Solution
 
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T04:49:23.244Z  
+**Submitted:** 2026-12-15T04:49:11.075Z  
 
 ```java
 import java.util.*;
@@ -74,25 +82,21 @@ class Codechef
         
         for (int i = 1; i <= T; i++)
         {
-           int X = sc.nextInt();
-           if (X > 100 && X <= 1000)
-           {
-               System.out.println(X - 25);
-           }
-           else if(X > 1000 && X <= 5000)
-           {
-               System.out.println(X - 100);
-           }
-           else if(X > 5000)
-           {
-               System.out.println(X - 500);
-           }
-           else{
-               System.out.println(X);
-           }
+            int B1 = sc.nextInt();
+            int B2 = sc.nextInt();
+            int B3 = sc.nextInt();
+            
+            if (B1 == 0 && B2 == 0 || B1 == 0 && B3 == 0 || B2 == 0 && B3 == 0)
+            {
+                System.out.println("Water filling time");
+            }
+            else{
+                System.out.println("Not now");
+            }
         }
 	}
 }
+
 ```
 
 ---
