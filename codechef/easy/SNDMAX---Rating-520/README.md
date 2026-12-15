@@ -42,7 +42,7 @@ Output
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T17:32:48.852Z  
+**Submitted:** 2026-12-15T08:28:56.924Z  
 
 ```java
 import java.util.*;
@@ -51,27 +51,23 @@ import java.io.*;
 
 class Codechef
 {
-	public static void main (String[] args) throws java.lang.Exception
-	{
-		// your code goes here
+    public static void main(String[] args) throws java.lang.Exception
+    {
+        // your code goes here
         Scanner sc = new Scanner(System.in);
-        int T = sc.nextInt();
-        
-        
-        for (int i =1; i <= T; i++)
-        {
-            int set[] = new int[3];
-            int max1, max2 = 0;
-            for (int j = 0; j <= 2; j++)
-            {
-                set[j] = sc.nextInt();
-            }
-            Arrays.sort(set);
-            System.out.println(set[1]);
-        }
-	}
-}
+        int N = sc.nextInt();
 
+        for (int i = 1; i <= N; i++)
+        {
+            int[] nums = new int[3];
+            nums[0] = sc.nextInt();
+            nums[1] = sc.nextInt();
+            nums[2] = sc.nextInt();
+            Arrays.sort(nums);
+            System.out.println(nums[1]);
+        }
+    }
+}
 ```
 
 ---
