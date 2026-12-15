@@ -68,7 +68,7 @@ It's better to buy from the second shop, spending $53$ coins.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T08:43:13.273Z  
+**Submitted:** 2026-12-15T08:43:28.099Z  
 
 ```java
 import java.util.*;
