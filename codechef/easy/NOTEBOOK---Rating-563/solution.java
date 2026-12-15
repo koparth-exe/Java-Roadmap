@@ -13,7 +13,7 @@ class Codechef
 		for (int i = 1; i <= T; i++)
 		{
 		    int N = sc.nextInt();
-		    System.out.println((int)(50 * N * 0.3));
+		    System.out.println(N * 10);
 		}
 	}
 }
