@@ -1,0 +1,94 @@
+# GPCK - Rating 263
+
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-green)
+
+## Problem
+
+### Gift Packs
+
+Chef is preparing gifts for a school event. He has $A$ notebooks and $B$ pens.
+
+Each gift pack must contain  **one notebook and one pen**. Each item can be used in only one pack.
+
+Find the  **maximum number of complete gift packs**  Chef can prepare.
+
+### Input Format
+
+The only line contains two integers $A$ and $B$ — the number of notebooks and pens.
+
+### Output Format
+
+Print a single integer — the maximum number of complete gift packs.
+
+### Constraints
+- $0 \le A,B \le 1000$
+### Sample 1:
+Input
+Output
+
+```
+5 3
+```
+
+```
+3
+```
+
+### Explanation:
+
+Chef can prepare $3$ gift packs using $3$ notebooks and all $3$ pens. The remaining $2$ notebooks cannot form another complete pack.
+
+### Sample 2:
+Input
+Output
+
+```
+2 6
+```
+
+```
+2
+```
+
+### Explanation:
+
+Chef has only $2$ notebooks, so he can prepare at most $2$ gift packs.
+
+## Solution
+
+**Language:** Java  
+**Runtime:** N/A  
+**Memory:** N/A  
+**Submitted:** 2026-12-15T08:48:46.091Z  
+
+```java
+import java.util.*;
+import java.lang.*;
+import java.io.*;
+
+class Codechef
+{
+	public static void main (String[] args) throws java.lang.Exception
+	{
+		// your code goes here
+		Scanner sc = new Scanner(System.in);
+		
+		int A = sc.nextInt();
+		int B = sc.nextInt();
+	    
+	    if (A <= B)
+	    {
+	        System.out.println(A);
+	    }
+	    else{
+	        System.out.println(B);
+	    }
+
+	}
+}
+
+```
+
+---
+
+[View on CodeChef](https://www.codechef.com/problems/GPCK)
