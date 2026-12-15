@@ -57,7 +57,7 @@ If there are $3$ rainy days and $4$ cloudy days, then the remaining $7-3-4=0$ da
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T17:03:23.779Z  
+**Submitted:** 2026-12-15T08:46:10.127Z  
 
 ```java
 import java.util.*;
