@@ -59,7 +59,7 @@ Similar to the previous explanation, the maximum total score that Team B can ach
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T08:12:22.546Z  
+**Submitted:** 2026-12-15T08:15:54.459Z  
 
 ```java
 import java.util.*;
