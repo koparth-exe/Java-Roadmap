@@ -12,22 +12,17 @@ class Codechef
         
         for (int i = 1; i <= T; i++)
         {
-           int X = sc.nextInt();
-           if (X > 100 && X <= 1000)
-           {
-               System.out.println(X - 25);
-           }
-           else if(X > 1000 && X <= 5000)
-           {
-               System.out.println(X - 100);
-           }
-           else if(X > 5000)
-           {
-               System.out.println(X - 500);
-           }
-           else{
-               System.out.println(X);
-           }
+            int B1 = sc.nextInt();
+            int B2 = sc.nextInt();
+            int B3 = sc.nextInt();
+            
+            if (B1 == 0 && B2 == 0 || B1 == 0 && B3 == 0 || B2 == 0 && B3 == 0)
+            {
+                System.out.println("Water filling time");
+            }
+            else{
+                System.out.println("Not now");
+            }
         }
 	}
 }
