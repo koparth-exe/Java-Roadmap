@@ -6,6 +6,9 @@
       <sourceFolder url="file://$MODULE_DIR$/Q1) Exception Handling" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Q2) Custom Exception" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Q3) Finally" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Q4) 2D Array/1.Best Method" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Q4) 2D Array/2.Set Method" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Q4) 2D Array/3.Chapparfad Method" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
