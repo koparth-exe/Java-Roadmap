@@ -11,7 +11,7 @@ class Codechef
         int N = sc.nextInt();
         int S = sc.nextInt();
         
-        if (4 * N < S)
+        if ((4 * N) < S)
         {
             int count = S - (4 * N);
             System.out.println(count);
