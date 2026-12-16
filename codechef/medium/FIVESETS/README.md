@@ -56,7 +56,7 @@ One possibility is for the matches to have lasted $4$, $3$, $3$ and $4$ sets, a 
 **Language:** Java  
 **Runtime:** 0.07 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-16T15:09:26.670Z  
+**Submitted:** 2026-12-16T15:10:29.450Z  
 
 ```java
 import java.util.*;
@@ -72,7 +72,7 @@ class Codechef
         int N = sc.nextInt();
         int S = sc.nextInt();
         
-        if (4 * N < S)
+        if ((4 * N) < S)
         {
             int count = S - (4 * N);
             System.out.println(count);
