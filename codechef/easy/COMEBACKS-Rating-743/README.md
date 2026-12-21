@@ -62,9 +62,9 @@ Output
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.20 s  
+**Runtime:** 0.18 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-17T15:58:08.673Z  
+**Submitted:** 2026-12-21T04:44:43.077Z  
 
 ```java
 import java.util.*;
@@ -100,7 +100,6 @@ class Codechef
         sc.close();
 	}
 }
-
 ```
 
 ---
