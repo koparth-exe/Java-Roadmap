@@ -59,9 +59,9 @@ NO
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1.06 s  
+**Runtime:** 0.92 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-17T18:24:07.424Z  
+**Submitted:** 2026-12-22T17:01:46.895Z  
 
 ```java
 import java.util.*;
