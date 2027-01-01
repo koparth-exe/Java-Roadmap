@@ -62,9 +62,9 @@ NO
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.14 s  
+**Runtime:** 0.16 s  
 **Memory:** N/A  
-**Submitted:** 2027-01-01T14:14:58.428Z  
+**Submitted:** 2027-01-01T14:16:19.935Z  
 
 ```java
 import java.util.*;
@@ -107,6 +107,7 @@ class Codechef
                 System.out.println("No");
             }
         }
+        sc.close();
 	}
 }
 
